@@ -10,7 +10,7 @@
 
 </div>
 
-I work on application security for web apps, APIs, and AI agents. I’m particularly interested in how applications enforce authorization and how teams turn security findings into repeatable checks in CI.
+I test web applications, APIs, and AI agents through penetration testing, secure code review, and threat modeling. I build automated security checks and release gates into CI/CD pipelines to catch vulnerabilities before deployment.
 
 ## Guides and books
 
