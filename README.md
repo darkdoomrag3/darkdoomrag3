@@ -28,7 +28,3 @@ A standalone, offline guide for application security interviews. It covers funda
 ![Trivy](https://img.shields.io/badge/-Trivy-1904DA?style=flat-square)
 ![Gitleaks](https://img.shields.io/badge/-Gitleaks-EE4266?style=flat-square)
 ![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square)
-
-## GitHub activity
-
-[![GitHub contribution activity over the last 31 days](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=darkdoomrag3&theme=github-compact&hide_border=true&hide_title=true&area=true)](https://github.com/darkdoomrag3?tab=overview)
