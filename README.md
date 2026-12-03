@@ -12,11 +12,10 @@
 
 I work on application security for web apps, APIs, and AI agents. I’m particularly interested in how applications enforce authorization and how teams turn security findings into repeatable checks in CI.
 
-## AppSec Interview Mastery
+## Guides and books
 
-A standalone, offline guide for application security interviews. It covers fundamentals and senior-level topics, including threat modeling, API security, and secure code review.
-
-[Browse the guide and source](https://github.com/darkdoomrag3/appsec-knowledge-sharing)
+- **[AppSec Interview Mastery](https://github.com/darkdoomrag3/appsec-knowledge-sharing)** — An offline HTML interview guide covering threat modeling, API security, and secure code review, from fundamentals to senior-level questions.
+- **[Comparative Analysis of Effective Techniques in Software Automation Testing](https://ketabrah.com/book/90969)** — My 2023 book on software test automation. [Companion code on GitHub](https://github.com/darkdoomrag3/AST-A-Comparative-Guideline-book).
 
 ## Tools I use
 
